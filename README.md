@@ -21,7 +21,6 @@ Ubuntu 22.04, с подключением информационных баз к
 | центральный сервис проверки BSL (API, журнал, `/ui`) | `bsl-api/README.md`, адреса страниц — `bsl-api/WEB-PAGES.md` |
 | MCP «BSL check lega» для OpenCode | `bsl-mcp/README.md` |
 
-Унаследованные файлы в корне (`Dockerfile`, `makefile`, `container/`, `arh/`) относятся к исходному образу 1С и к текущей работе не относятся.
 
 ## 1. Архитектура
 

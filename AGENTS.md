@@ -36,5 +36,4 @@ Docker-команды запускать **на VM через SSH**. Приме�
 | `bsl-server/` | BSL Language Server в Docker: batch-проверка каталогов, образ, скрипт обновления hbk | действующий |
 | `bsl-api/` | центральный HTTP-сервис проверки BSL: журнал, статистика, страница `/ui`, Swagger | действующий, стек `bsl` в Portainer |
 | `bsl-mcp/` | MCP-сервер «BSL check lega» для OpenCode (HTTP-клиент к `bsl-api`) | действующий |
-| корень: `Dockerfile`, `makefile`, `container/`, `arh/` | унаследованный образ 1С из исходного репозитория, не относится к текущим задачам | устаревший |
 
