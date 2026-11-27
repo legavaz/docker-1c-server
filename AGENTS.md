@@ -28,12 +28,13 @@ Docker-команды запускать **на VM через SSH**. Приме�
 
 ## Что это за проект
 
-Репозиторий `legavaz/docker-1c-server` (публичный) содержит несколько независимых частей:
+Репозиторий `legavaz/docker-1c-server` (публичный): сервер 1С:Предприятие 8.3.27.2342 в Docker
+с подключением информационных баз к PostgreSQL.
 
-| Путь | Что это | Статус |
-|---|---|---|
-| `1c-server/` | сервер 1С:Предприятие 8.3.27.2342 в Docker, подключение к PostgreSQL | действующий |
-| `bsl-server/` | BSL Language Server в Docker: batch-проверка каталогов, образ, скрипт обновления hbk | действующий |
-| `bsl-api/` | центральный HTTP-сервис проверки BSL: журнал, статистика, страница `/ui`, Swagger | действующий, стек `bsl` в Portainer |
-| `bsl-mcp/` | MCP-сервер «BSL check lega» для OpenCode (HTTP-клиент к `bsl-api`) | действующий |
+| Путь | Что это |
+|---|---|
+| `1c-server/` | Dockerfile, entrypoint, `run.sh`, `docker-compose.yml`, SQL-скрипты для PostgreSQL |
+
+Проверка кода 1С (BSL) — отдельный репозиторий `legavaz/1c-bsl-check`
+(движок BSL, HTTP-сервис с журналом и `/ui`, MCP-инструмент).
 

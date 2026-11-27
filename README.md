@@ -12,14 +12,12 @@ Ubuntu 22.04, с подключением информационных баз к
 
 ## Состав репозитория
 
-**Установка всего проекта с нуля — `INSTALL.md`** (сервер BSL → сервис API → MCP).
-
 | Раздел | Документация |
 |---|---|
-| сервер 1С в Docker (этот документ) | `README.md`, `1c-server/` |
-| BSL Language Server (batch-проверка каталогов) | `bsl-server/README.md` |
-| центральный сервис проверки BSL (API, журнал, `/ui`) | `bsl-api/README.md`, адреса страниц — `bsl-api/WEB-PAGES.md` |
-| MCP «BSL check lega» для OpenCode | `bsl-mcp/README.md` |
+| сервер 1С в Docker | этот документ, `1c-server/` |
+
+Проверка кода 1С (BSL) вынесена в отдельный репозиторий:
+**https://github.com/legavaz/1c-bsl-check** (движок BSL, HTTP-сервис с журналом и `/ui`, MCP-инструмент).
 
 
 ## 1. Архитектура
